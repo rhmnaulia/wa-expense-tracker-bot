@@ -4,6 +4,12 @@ A WhatsApp bot that tracks shared household expenses through natural language me
 
 Built with **Bun** + **TypeScript** — zero database, zero framework, just clean code and the Sheets API.
 
+## Background
+
+My fiancee and I needed a simple way to track our shared expenses — groceries, bills, dining out, and everything in between. We tried expense apps, but they always felt like extra work: open the app, pick a category, type the amount, save. Half the time we'd forget.
+
+Since we already have a WhatsApp group for daily conversations, I built a bot that lives right there. Now tracking an expense is as easy as sending a message: `makan siang 25rb aul`. The bot parses it, categorizes it, logs it to Google Sheets, and confirms — all in seconds. Google Sheets was a deliberate choice over a database because my fiancee can open the spreadsheet anytime to see our spending without needing any technical knowledge.
+
 ## Features
 
 - **Natural language parsing** — send `belanja sayur 75rb aul` and the bot understands the description, amount, and who paid
